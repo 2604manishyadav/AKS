@@ -1,0 +1,6 @@
+rgname                 = "dev-manish-rg"
+service_principal_name = "dev-manish-spn"
+keyvault_name          = "dev-manish-kv-101"
+SUB_ID = "38e1dbcd-58ed-4e4d-aba4-8a3a7c2d4e46"
+cluster_name = "dev-manish-cluster"
+node_pool_name = "devnp"

@@ -1,0 +1,6 @@
+rgname                 = "stage-manish-rg"
+service_principal_name = "stage-manish-spn"
+keyvault_name          = "stage-manish-kv-101"
+SUB_ID = ""
+node_pool_name = "stagenp"
+cluster_name = "stage-stage-cluster"
